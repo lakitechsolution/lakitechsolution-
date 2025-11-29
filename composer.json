@@ -1,0 +1,8 @@
+{
+    "name": "lakitech/contact-form",
+    "description": "Contact form for Laki Tech Solutions",
+    "require": {
+        "phpmailer/phpmailer": "^6.9"
+    }
+}
+
